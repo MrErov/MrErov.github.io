@@ -41,7 +41,7 @@
     },
     "devops": {
       "title": "DevOps & Cloud",
-      "desc": "Docker containerization, CI/CD pipelines, AWS/GCP deployments. Infrastructure as code and monitoring."
+      "desc": "Docker containerization, CI/CD pipelines, AWS deployments. Infrastructure as code and monitoring."
     }
   },
   "skills": {

@@ -41,7 +41,7 @@
     },
     "devops": {
       "title": "DevOps & Cloud",
-      "desc": "Containerización con Docker, pipelines CI/CD, despliegues en AWS/GCP. Infraestructura como código y monitoreo."
+      "desc": "Containerización con Docker, pipelines CI/CD, despliegues en AWS. Infraestructura como código y monitoreo."
     }
   },
   "skills": {
