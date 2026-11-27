@@ -136,6 +136,11 @@
       "meta": "MIT · SDD + TDD + ODD · Agnóstica de harness"
     },
     "project4": {
+      "title": "Poseidon Agent",
+      "category": "Agente IA",
+      "meta": "213 tests en verde · Python / TUI Textual · MIT"
+    },
+    "project5": {
       "title": "Backend Empresarial Privado",
       "category": "Privado / NDA",
       "nda": "Proyecto Empresarial Privado (NDA)"
