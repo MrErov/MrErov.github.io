@@ -36,7 +36,7 @@ filterBtns.forEach((btn) => {
   });
 });
 
-// contact form: enable submit only when valid
+// contact form: enable submit when valid & open pre-filled mailto
 const form = $('[data-form]');
 const formInputs = $$('[data-form-input]');
 const formBtn = $('[data-form-btn]');
@@ -52,30 +52,106 @@ if (form && formBtn) {
 
   formInputs.forEach((input) => input.addEventListener('input', syncForm));
   syncForm();
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!form.checkValidity()) return;
+
+    const name = ($('#contact-name', form)?.value || '').trim();
+    const email = ($('#contact-email', form)?.value || '').trim();
+    const message = ($('#contact-message', form)?.value || '').trim();
+
+    const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    window.location.href = `mailto:eurickramiro.ospinovelasquez@gmail.com?subject=${subject}&body=${body}`;
+  });
 }
 
-// page tabs
+// copy email button
+const copyBtn = $('[data-copy-email]');
+
+if (copyBtn) {
+  copyBtn.addEventListener('click', async () => {
+    const email = copyBtn.dataset.copyEmail;
+    try {
+      await navigator.clipboard.writeText(email);
+    } catch {
+      const tmp = document.createElement('textarea');
+      tmp.value = email;
+      tmp.setAttribute('readonly', '');
+      tmp.style.position = 'absolute';
+      tmp.style.left = '-9999px';
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      document.body.removeChild(tmp);
+    }
+
+    const copiedLabel = (typeof I18n !== 'undefined' && I18n.t('contact.copiedBtn')) || 'Copied';
+    const defaultLabel = (typeof I18n !== 'undefined' && I18n.t('contact.copyBtn')) || 'Copy email';
+    copyBtn.textContent = copiedLabel;
+    copyBtn.classList.add('is-copied');
+
+    window.setTimeout(() => {
+      copyBtn.textContent = defaultLabel;
+      copyBtn.classList.remove('is-copied');
+    }, 1800);
+  });
+}
+
+// page tabs + hash routing
 const navLinks = $$('[data-nav-link]');
 const pages = $$('[data-page]');
+const validPages = new Set(pages.map((p) => p.dataset.page));
+
+const activatePage = (target, { updateHash = true, scrollTop = true } = {}) => {
+  if (!validPages.has(target)) return;
+
+  navLinks.forEach((link) => {
+    const on = link.dataset.navPage === target;
+    link.classList.toggle('active', on);
+    if (on) {
+      link.setAttribute('aria-current', 'page');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
+
+  pages.forEach((page) => {
+    page.classList.toggle('active', page.dataset.page === target);
+  });
+
+  if (updateHash && window.location.hash !== `#${target}`) {
+    history.pushState(null, '', `#${target}`);
+  }
+
+  if (scrollTop) {
+    window.scrollTo(0, 0);
+  }
+};
 
 navLinks.forEach((link) => {
   link.addEventListener('click', () => {
-    const target = link.dataset.navPage;
-
-    navLinks.forEach((other) => {
-      const on = other === link;
-      other.classList.toggle('active', on);
-      if (on) {
-        other.setAttribute('aria-current', 'page');
-      } else {
-        other.removeAttribute('aria-current');
-      }
-    });
-
-    pages.forEach((page) => {
-      page.classList.toggle('active', page.dataset.page === target);
-    });
-
-    window.scrollTo(0, 0);
+    activatePage(link.dataset.navPage);
   });
 });
+
+$$('[data-goto-page]').forEach((trigger) => {
+  trigger.addEventListener('click', (event) => {
+    const target = trigger.dataset.gotoPage;
+    if (validPages.has(target)) {
+      event.preventDefault();
+      activatePage(target);
+    }
+  });
+});
+
+const syncFromHash = () => {
+  const hash = window.location.hash.replace(/^#/, '').toLowerCase();
+  if (validPages.has(hash)) {
+    activatePage(hash, { updateHash: false, scrollTop: false });
+  }
+};
+
+window.addEventListener('hashchange', syncFromHash);
+syncFromHash();

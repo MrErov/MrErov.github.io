@@ -822,6 +822,10 @@ a:hover {
   color: var(--ink-3);
 }
 
+.ledger-cta {
+  margin-top: 14px;
+}
+
 .scope-list {
   border-top: 1px solid var(--ink);
 }
@@ -1221,18 +1225,48 @@ a:hover {
   color: var(--ink-2);
 }
 
+.contact-email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: 16px;
+}
+
 .contact-email {
   display: inline;
-  margin-top: 14px;
   font-size: clamp(1rem, 1.4vw, 1.1rem);
   font-weight: 600;
   line-height: 1.4;
   overflow-wrap: anywhere;
 }
 
-.contact-note + .contact-email {
-  display: inline-block;
-  margin-top: 16px;
+.btn-copy {
+  padding: 5px 10px 4px;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  background: transparent;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.btn-copy:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+  background: rgba(28, 27, 24, 0.05);
+}
+
+.btn-copy.is-copied {
+  color: var(--paper);
+  background: var(--pass);
+  border-color: var(--pass);
 }
 
 .particulars-contact {

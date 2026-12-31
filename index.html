@@ -8,6 +8,17 @@
   <title data-i18n="page.title">Eurick Ospino — Backend &amp; AI Engineer</title>
   <meta name="description" content="Portfolio of Eurick Ospino, Backend &amp; AI Engineer: Odoo fiscal modules, RAG assistants and agent tooling, documented as an audit dossier with tests, CI and releases.">
   <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://mrerov.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mrerov.github.io/">
+  <meta property="og:title" content="Eurick Ospino — Backend &amp; AI Engineer">
+  <meta property="og:description" content="Fiscal ERP, backend APIs and AI agents in Python, documented as an audit dossier with verified test counts, CI runs and releases.">
+  <meta property="og:image" content="https://mrerov.github.io/assets/images/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Eurick Ospino — Backend &amp; AI Engineer">
+  <meta name="twitter:description" content="Fiscal ERP, backend APIs and AI agents in Python — backed by verified tests, CI runs and releases.">
+  <meta name="twitter:image" content="https://mrerov.github.io/assets/images/profile.jpg">
 
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
@@ -225,7 +236,7 @@
                       </td>
                       <td>
                         <span class="cell-label" data-i18n="ledger.colRelease">Release</span>
-                        <span class="cell-value mono" data-i18n="ledger.demoNda">Public demo · NDA code</span>
+                        <span class="cell-value mono" data-i18n="ledger.demoNda">Reference repo · NDA code</span>
                       </td>
                     </tr>
                     <tr>
@@ -269,6 +280,13 @@
 
                 <p class="ledger-note" data-i18n="ledger.note">
                   Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026.
+                </p>
+
+                <p class="ledger-cta">
+                  <a class="case-link" href="#portfolio" data-goto-page="portfolio">
+                    <span data-i18n="ledger.cta">Inspect all 5 case files with screenshots</span>
+                    <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg>
+                  </a>
                 </p>
               </div>
             </section>
@@ -556,7 +574,7 @@
                         </div>
                         <div>
                           <dt data-i18n="case.releaseLabel">Release</dt>
-                          <dd data-i18n="portfolio.project2.release">Public demo</dd>
+                          <dd data-i18n="portfolio.project2.release">Reference repo</dd>
                         </div>
                         <div>
                           <dt data-i18n="case.licenseLabel">License</dt>
@@ -702,12 +720,12 @@
                           <span class="seal-note" data-i18n="portfolio.project5.seal">Sealed file</span>
                         </div>
                       </div>
-                      <figcaption data-i18n="portfolio.project5.stack">Enterprise backend · Details under NDA</figcaption>
+                      <figcaption data-i18n="portfolio.project5.stack">Python · FastAPI · PostgreSQL · Webhooks (NDA)</figcaption>
                     </figure>
 
                     <div class="case-info">
                       <p class="case-summary" data-i18n="portfolio.project5.summary">
-                        Enterprise backend under a non-disclosure agreement. Scope, stack and outcomes are covered by the NDA and discussed in conversation.
+                        Production backend systems delivered under NDA: async REST APIs, webhook-driven automation and real-time tracking modules. Client names and source code remain private; architecture and outcomes are discussed in conversation.
                       </p>
 
                       <dl class="evidence">
@@ -743,7 +761,10 @@
                 <h3 class="section-title" id="contact-direct-title" data-i18n="contact.directTitle">Direct line</h3>
                 <p class="contact-note" data-i18n="contact.directNote">For roles, freelance work or a question about a case file, email is the fastest route.</p>
 
-                <a class="contact-email" href="mailto:eurickramiro.ospinovelasquez@gmail.com">eurickramiro.ospinovelasquez@gmail.com</a>
+                <div class="contact-email-row">
+                  <a class="contact-email" href="mailto:eurickramiro.ospinovelasquez@gmail.com">eurickramiro.ospinovelasquez@gmail.com</a>
+                  <button class="btn-copy" type="button" data-copy-email="eurickramiro.ospinovelasquez@gmail.com" data-i18n="contact.copyBtn">Copy email</button>
+                </div>
 
                 <dl class="particulars particulars-contact">
                   <div>
@@ -770,9 +791,9 @@
               </section>
 
               <section class="contact-form" aria-labelledby="contact-form-title">
-                <h3 class="section-title" id="contact-form-title" data-i18n="contact.formTitle">Get in touch</h3>
+                <h3 class="section-title" id="contact-form-title" data-i18n="contact.formTitle">Draft a message</h3>
 
-                <form action="https://formspree.io/f/your-form-id" method="POST" class="form" data-form>
+                <form action="mailto:eurickramiro.ospinovelasquez@gmail.com" method="GET" class="form" data-form>
 
                   <div class="field">
                     <label for="contact-name" data-i18n="contact.nameLabel">Full name</label>

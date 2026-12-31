@@ -44,12 +44,13 @@
     "colRelease": "Entrega",
     "pass": "En verde",
     "proprietary": "Propietaria",
-    "demoNda": "Demo pública · código NDA",
+    "demoNda": "Repo de referencia · código NDA",
     "evOdoo": "474 pruebas + 9 E2E",
     "evAssistant": "957 superados · 13 omitidos",
     "evPoseidon": "1.181 tests · 72 archivos",
     "evKeel": "6 meta-skills · 5 fases",
-    "note": "Cifras y estados copiados del README de cada repositorio, sus ejecuciones de CI y su última entrega. Revisado el 30 dic 2026."
+    "note": "Cifras y estados copiados del README de cada repositorio, sus ejecuciones de CI y su última entrega. Revisado el 30 dic 2026.",
+    "cta": "Explorar los 5 expedientes con capturas"
   },
   "service": {
     "title": "Ámbito de trabajo",
@@ -167,7 +168,7 @@
       "stack": "LangChain · LangGraph · ChromaDB · FastAPI",
       "summary": "Asistente conversacional sobre normativa SENIAT, ISLR e IVA. LangGraph orquesta la recuperación sobre ChromaDB; el repositorio público es la arquitectura de referencia del sistema de producción bajo NDA.",
       "tests": "957 superados · 13 omitidos",
-      "release": "Demo pública",
+      "release": "Repo de referencia",
       "license": "Código bajo NDA"
     },
     "project3": {
@@ -194,8 +195,8 @@
       "title": "Backend Empresarial Privado",
       "category": "Privado · NDA",
       "seal": "Expediente sellado",
-      "stack": "Backend empresarial · Detalles bajo NDA",
-      "summary": "Backend empresarial bajo acuerdo de confidencialidad. El alcance, el stack y los resultados están cubiertos por el NDA y se conversan en entrevista.",
+      "stack": "Python · FastAPI · PostgreSQL · Webhooks (NDA)",
+      "summary": "Sistemas backend en producción entregados bajo NDA: APIs REST asíncronas, automatización por webhooks y módulos de seguimiento en tiempo real. El cliente y el código permanecen privados; la arquitectura y los resultados se conversan en entrevista.",
       "status": "Bajo NDA",
       "link": "No público"
     }
@@ -224,12 +225,14 @@
     "cvLabel": "CV",
     "cvEnText": "English (PDF)",
     "cvEsText": "Español (PDF)",
-    "formTitle": "Ponte en contacto",
+    "formTitle": "Redactar mensaje",
+    "copyBtn": "Copiar correo",
+    "copiedBtn": "Copiado",
     "nameLabel": "Nombre completo",
     "emailLabel": "Correo electrónico",
     "messageLabel": "Mensaje",
-    "sendBtn": "Enviar mensaje",
-    "orEmailPrefix": "O escríbeme directamente a"
+    "sendBtn": "Abrir en correo",
+    "orEmailPrefix": "Abre tu cliente de correo dirigido a"
   },
   "footer": {
     "note": "HTML, CSS y JS estáticos — sin framework ni build."

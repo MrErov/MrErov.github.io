@@ -44,12 +44,13 @@
     "colRelease": "Release",
     "pass": "Passing",
     "proprietary": "Proprietary",
-    "demoNda": "Public demo · NDA code",
+    "demoNda": "Reference repo · NDA code",
     "evOdoo": "474 tests + 9 E2E",
     "evAssistant": "957 passed · 13 skipped",
     "evPoseidon": "1,181 tests · 72 files",
     "evKeel": "6 meta-skills · 5 phases",
-    "note": "Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026."
+    "note": "Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026.",
+    "cta": "Inspect all 5 case files with screenshots"
   },
   "service": {
     "title": "Scope of work",
@@ -167,7 +168,7 @@
       "stack": "LangChain · LangGraph · ChromaDB · FastAPI",
       "summary": "Conversational assistant over SENIAT, ISLR and IVA regulations. LangGraph orchestrates retrieval over ChromaDB; the public repository is the reference architecture for the production system under NDA.",
       "tests": "957 passed · 13 skipped",
-      "release": "Public demo",
+      "release": "Reference repo",
       "license": "NDA code"
     },
     "project3": {
@@ -194,8 +195,8 @@
       "title": "Private Enterprise Backend",
       "category": "Private · NDA",
       "seal": "Sealed file",
-      "stack": "Enterprise backend · Details under NDA",
-      "summary": "Enterprise backend under a non-disclosure agreement. Scope, stack and outcomes are covered by the NDA and discussed in conversation.",
+      "stack": "Python · FastAPI · PostgreSQL · Webhooks (NDA)",
+      "summary": "Production backend systems delivered under NDA: async REST APIs, webhook-driven automation and real-time tracking modules. Client names and source code remain private; architecture and outcomes are discussed in conversation.",
       "status": "Under NDA",
       "link": "Not public"
     }
@@ -224,12 +225,14 @@
     "cvLabel": "CV",
     "cvEnText": "English (PDF)",
     "cvEsText": "Español (PDF)",
-    "formTitle": "Get in touch",
+    "formTitle": "Draft a message",
+    "copyBtn": "Copy email",
+    "copiedBtn": "Copied",
     "nameLabel": "Full name",
     "emailLabel": "Email address",
     "messageLabel": "Message",
-    "sendBtn": "Send message",
-    "orEmailPrefix": "Or reach me directly at"
+    "sendBtn": "Open in email client",
+    "orEmailPrefix": "Opens your mail app addressed to"
   },
   "footer": {
     "note": "Static HTML, CSS and JS — no framework, no build step."
