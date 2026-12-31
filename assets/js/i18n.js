@@ -52,6 +52,14 @@ const I18n = (function() {
         el.setAttribute('aria-label', translation);
       }
     });
+
+    document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+      const key = el.getAttribute('data-i18n-alt');
+      const translation = getNestedTranslation(key);
+      if (translation) {
+        el.setAttribute('alt', translation);
+      }
+    });
   }
 
   function getNestedTranslation(key) {
@@ -73,7 +81,9 @@ const I18n = (function() {
     localStorage.setItem('preferred-lang', lang);
 
     langBtns.forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.lang === lang);
+      const on = btn.dataset.lang === lang;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', String(on));
     });
   }
 

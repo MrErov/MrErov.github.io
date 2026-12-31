@@ -1,67 +1,97 @@
 {
   "page": {
-    "title": "Eurick Ospino - Ingeniero Backend & IA"
+    "title": "Eurick Ospino — Ingeniero Backend & IA"
+  },
+  "a11y": {
+    "skip": "Saltar al contenido"
   },
   "sidebar": {
     "name": "Eurick Ospino",
-    "title": "Ingeniero Backend & IA",
-    "showContacts": "Mostrar Contactos"
+    "caption": "Eurick Ospino · mrerov",
+    "toggle": "Ficha y contacto",
+    "focusLabel": "Enfoque",
+    "focus": "Backend · Odoo · sistemas de IA",
+    "statusLabel": "Estado",
+    "status": "Abierto a roles remotos y freelance"
+  },
+  "masthead": {
+    "role": "Ingeniero Backend & IA",
+    "stack": "Python · Odoo · sistemas LLM",
+    "lede": "Construyo sistemas fiscales, backend y de IA en Python, y guardo las pruebas: aquí están los conteos de tests, el estado de CI y las versiones.",
+    "stamp": "Abierto a remoto",
+    "stampSub": "Backend · IA · DevOps"
   },
   "nav": {
+    "label": "Secciones del expediente",
     "about": "Sobre mí",
     "resume": "Currículum",
     "portfolio": "Portafolio",
     "contact": "Contacto"
   },
-  "contact": {
-    "email": "Correo",
-    "linkedin": "LinkedIn",
-    "github": "GitHub",
-    "location": "Ubicación",
-    "remote": "Remoto"
+  "lang": {
+    "label": "Idioma"
   },
   "about": {
     "title": "Sobre mí",
-    "p1": "Ingeniero Backend & IA especializado en Python, Odoo y LangChain. Construyo sistemas escalables con FastAPI, Docker y PostgreSQL, aplicando prácticas TDD para entregar soluciones robustas. Actualmente enfocado en aplicaciones impulsadas por IA y personalización de ERP.",
-    "p2": "Experiencia desarrollando módulos fiscales para Odoo (300+ tests), sistemas RAG con LangChain y despliegues containerizados. Abierto a oportunidades remotas en ingeniería IA/Backend."
+    "p1": "Ingeniero Backend & IA; trabajo con Python, Odoo y LangChain. Construyo sistemas fiscales y operativos con FastAPI, Docker y PostgreSQL, y los pruebo antes de confiar en ellos: TDD, CI en cada push y conteos de tests publicados.",
+    "p2": "Mi trabajo reciente abarca cumplimiento SENIAT, ISLR e IVA en Odoo 19, un asistente RAG sobre normativa fiscal y un runtime gobernado por fases para agentes de código. Abierto a roles remotos de Backend, IA y DevOps o proyectos freelance."
+  },
+  "ledger": {
+    "title": "Registro de evidencia",
+    "colCase": "Expediente",
+    "colEvidence": "Evidencia",
+    "colCI": "CI",
+    "colRelease": "Entrega",
+    "pass": "En verde",
+    "proprietary": "Propietaria",
+    "demoNda": "Demo pública · código NDA",
+    "evOdoo": "474 pruebas + 9 E2E",
+    "evAssistant": "957 superados · 13 omitidos",
+    "evPoseidon": "1.181 tests · 72 archivos",
+    "evKeel": "6 meta-skills · 5 fases",
+    "note": "Cifras y estados copiados del README de cada repositorio, sus ejecuciones de CI y su última entrega. Revisado el 30 dic 2026."
   },
   "service": {
-    "title": "Qué hago",
+    "title": "Ámbito de trabajo",
     "backend": {
       "title": "Desarrollo Backend",
-      "desc": "Construcción de APIs REST con FastAPI, Python y PostgreSQL. Arquitectura limpia, TDD y despliegues containerizados con Docker."
+      "desc": "APIs REST con FastAPI, Python y PostgreSQL. Arquitectura limpia, TDD y despliegues containerizados.",
+      "tools": "FastAPI · PostgreSQL · Docker · pytest"
     },
     "odoo": {
       "title": "Desarrollo Odoo",
-      "desc": "Desarrollo de módulos personalizados, cumplimiento fiscal e integraciones ERP. 300+ tests garantizando fiabilidad en producción."
+      "desc": "Módulos personalizados, cumplimiento fiscal e integraciones ERP; el módulo ContaFis ejecuta 474 tests más 9 E2E en CI.",
+      "tools": "Odoo 17/19 · Python · PostgreSQL · Docker"
     },
     "ai": {
       "title": "Ingeniería IA",
-      "desc": "Sistemas RAG, agentes LangChain y aplicaciones con LLM. Bases de datos vectoriales, prompt engineering y frameworks de evaluación."
+      "desc": "Pipelines RAG, agentes con LangChain y LangGraph y herramientas con LLM y búsqueda vectorial sobre documentos de dominio.",
+      "tools": "LangChain · LangGraph · ChromaDB · LangSmith"
     },
     "devops": {
       "title": "DevOps & Cloud",
-      "desc": "Containerización con Docker, pipelines CI/CD, despliegues en AWS. Infraestructura como código y monitoreo."
+      "desc": "Empaquetado con Docker, pipelines CI/CD, webhooks y administración Linux para equipos pequeños que publican seguido.",
+      "tools": "GitHub Actions · Docker · AWS · Linux"
     }
   },
   "skills": {
-    "title": "Stack Tecnológico",
-    "python": "Python",
-    "odoo": "Framework Odoo",
-    "fastapi": "FastAPI",
-    "docker": "Docker",
-    "langchain": "LangChain / LLMs",
-    "postgresql": "PostgreSQL",
-    "tdd": "TDD / Testing",
-    "aws": "AWS / Cloud"
+    "title": "Stack de trabajo",
+    "coreLabel": "Base",
+    "core": "Python · FastAPI · Odoo 17/19 · PostgreSQL · APIs REST · Pydantic",
+    "aiLabel": "IA y agentes",
+    "ai": "LangChain · LangGraph · LangSmith · ChromaDB · RAG · OpenAI · NVIDIA NIM",
+    "opsLabel": "Entrega",
+    "ops": "Docker · GitHub Actions · Linux · Webhooks · n8n · AWS",
+    "frontLabel": "Frontend",
+    "front": "TypeScript · JavaScript · React · Next.js"
   },
   "featured": {
-    "title": "Enlaces Destacados y CV",
-    "github": "Perfil GitHub",
-    "linkedin": "Perfil LinkedIn",
-    "profileReadme": "README de Perfil",
-    "cvEn": "Descargar CV (EN)",
-    "cvEs": "Descargar CV (ES)"
+    "github": "Perfil de GitHub: MrErov",
+    "linkedin": "Perfil de LinkedIn: Eurick Ospino",
+    "profileReadme": "README de perfil de GitHub",
+    "profileReadmeShort": "README de perfil",
+    "cvEn": "Descargar CV en inglés (PDF)",
+    "cvEs": "Descargar CV en español (PDF)"
   },
   "resume": {
     "title": "Currículum",
@@ -81,7 +111,7 @@
     },
     "exp1": {
       "title": "Hiresprint LLC — Desarrollador Backend (Remoto)",
-      "dates": "Marz. 2026 — Jul. 2026",
+      "dates": "Mar. 2026 — Jul. 2026",
       "desc": "Automatización de llamadas con IA (Shuttler): agentes GPT-4 y API de ElevenLabs activados por webhooks, procesando +200 llamadas/día (-40% tiempos de gestión). Seguimiento en tiempo real: módulo asíncrono con +500 conexiones simultáneas (-30% tickets de estado). Pipeline automatizado de integración API (REST/JSON) para editor web masivo (+50% velocidad)."
     },
     "exp2": {
@@ -115,44 +145,93 @@
   },
   "portfolio": {
     "title": "Portafolio",
+    "lede": "Cuatro expedientes públicos y uno bajo NDA. Abre un repositorio para comprobar las cifras.",
+    "filterLabel": "Filtrar expedientes",
     "filterAll": "Todos",
     "filterOdoo": "Odoo",
     "filterAI": "IA/ML",
     "filterBackend": "Backend",
-    "selectCategory": "Seleccionar categoría",
     "project1": {
       "title": "ContaFis Odoo",
-      "category": "Odoo",
-      "meta": "337 tests automatizados · Python / Odoo"
+      "category": "Odoo · Cumplimiento fiscal",
+      "alt": "Tablero de cumplimiento de ContaFis Odoo con tarjetas de empresas y documentos pendientes",
+      "stack": "Odoo 19 · Python · PostgreSQL · Docker",
+      "summary": "Cumplimiento fiscal, parafiscal y documental para empresas venezolanas sobre Odoo 19: calendario SENIAT, conciliación ISLR, libro IVA, alertas por correo y WhatsApp, digitalización de facturas con IA y bot integrado en Discuss.",
+      "tests": "474 unitarios + 9 E2E",
+      "license": "Propietaria"
     },
     "project2": {
       "title": "ContaFis AI Assistant",
-      "category": "IA/ML",
-      "meta": "680 tests automatizados · LangChain / RAG"
+      "category": "IA/ML · Asistente RAG",
+      "alt": "Pantalla de ajustes de ContaFis AI con el asistente respondiendo preguntas sobre vencimientos fiscales",
+      "stack": "LangChain · LangGraph · ChromaDB · FastAPI",
+      "summary": "Asistente conversacional sobre normativa SENIAT, ISLR e IVA. LangGraph orquesta la recuperación sobre ChromaDB; el repositorio público es la arquitectura de referencia del sistema de producción bajo NDA.",
+      "tests": "957 superados · 13 omitidos",
+      "release": "Demo pública",
+      "license": "Código bajo NDA"
     },
     "project3": {
       "title": "Keel Nav",
-      "category": "Metodología",
-      "meta": "MIT · SDD + TDD + ODD · Agnóstica de harness"
+      "category": "Metodología · Markdown puro",
+      "alt": "Banner de Keel Nav: la quilla estructural para ingeniería asistida por IA",
+      "stack": "Markdown · SDD + TDD + ODD",
+      "summary": "Protocolo agnóstico de harness para ingeniería asistida por IA: cinco fases, seis meta-skills en Markdown puro y auditorías ciegas basadas en SDD, TDD, ODD y EGM. Funciona en cualquier interfaz LLM sin dependencias de ejecución.",
+      "evidence": "6 meta-skills · 5 fases",
+      "harness": "Cualquier interfaz LLM",
+      "license": "MIT"
     },
     "project4": {
       "title": "Poseidon Agent",
-      "category": "Agente IA",
-      "meta": "213 tests en verde · Python / TUI Textual · MIT"
+      "category": "Agente IA · CLI local-first",
+      "alt": "Ilustración de Poseidon Agent: Poseidón con farol y tridente",
+      "stack": "Python · Textual TUI · LiteLLM",
+      "summary": "Runtime guiado para Keel Nav: conduce Claude Code, Codex, OpenCode, LiteLLM o Herdr por seis fases fijas con memoria por capas, un guardián determinista y una TUI en Textual.",
+      "tests": "1.181 tests · 72 archivos",
+      "release": "v4.8.0 Alfa",
+      "license": "MIT"
     },
     "project5": {
       "title": "Backend Empresarial Privado",
-      "category": "Privado / NDA",
-      "nda": "Proyecto Empresarial Privado (NDA)"
+      "category": "Privado · NDA",
+      "seal": "Expediente sellado",
+      "stack": "Backend empresarial · Detalles bajo NDA",
+      "summary": "Backend empresarial bajo acuerdo de confidencialidad. El alcance, el stack y los resultados están cubiertos por el NDA y se conversan en entrevista.",
+      "status": "Bajo NDA",
+      "link": "No público"
     }
   },
+  "case": {
+    "testsLabel": "Tests",
+    "ciLabel": "CI",
+    "releaseLabel": "Entrega",
+    "licenseLabel": "Licencia",
+    "evidenceLabel": "Evidencia",
+    "harnessLabel": "Harness",
+    "statusLabel": "Estado",
+    "linkLabel": "Enlace",
+    "repo": "Repositorio",
+    "demo": "Demo en vivo"
+  },
   "contact": {
+    "email": "Correo",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "location": "Ubicación",
+    "remote": "Remoto · Venezuela",
     "title": "Contacto",
+    "directTitle": "Línea directa",
+    "directNote": "Para roles, trabajo freelance o dudas sobre un expediente, el correo es la vía más rápida.",
+    "cvLabel": "CV",
+    "cvEnText": "English (PDF)",
+    "cvEsText": "Español (PDF)",
     "formTitle": "Ponte en contacto",
-    "namePlaceholder": "Nombre completo",
-    "emailPlaceholder": "Dirección de correo",
-    "messagePlaceholder": "Tu mensaje",
+    "nameLabel": "Nombre completo",
+    "emailLabel": "Correo electrónico",
+    "messageLabel": "Mensaje",
     "sendBtn": "Enviar mensaje",
-    "orEmailPrefix": "O contáctame directamente en"
+    "orEmailPrefix": "O escríbeme directamente a"
+  },
+  "footer": {
+    "note": "HTML, CSS y JS estáticos — sin framework ni build."
   }
 }

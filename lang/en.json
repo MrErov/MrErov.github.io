@@ -1,67 +1,97 @@
 {
   "page": {
-    "title": "Eurick Ospino - Backend & AI Engineer"
+    "title": "Eurick Ospino — Backend & AI Engineer"
+  },
+  "a11y": {
+    "skip": "Skip to content"
   },
   "sidebar": {
     "name": "Eurick Ospino",
-    "title": "Backend & AI Engineer",
-    "showContacts": "Show Contacts"
+    "caption": "Eurick Ospino · mrerov",
+    "toggle": "Record & contact",
+    "focusLabel": "Focus",
+    "focus": "Backend · Odoo · AI systems",
+    "statusLabel": "Status",
+    "status": "Open to remote roles & freelance"
+  },
+  "masthead": {
+    "role": "Backend & AI Engineer",
+    "stack": "Python · Odoo · LLM systems",
+    "lede": "I build fiscal, backend and AI systems in Python, and I keep the receipts: test counts, CI runs and releases are on this page.",
+    "stamp": "Open to remote",
+    "stampSub": "Backend · AI · DevOps"
   },
   "nav": {
+    "label": "Dossier sections",
     "about": "About",
     "resume": "Resume",
     "portfolio": "Portfolio",
     "contact": "Contact"
   },
-  "contact": {
-    "email": "Email",
-    "linkedin": "LinkedIn",
-    "github": "GitHub",
-    "location": "Location",
-    "remote": "Remote"
+  "lang": {
+    "label": "Language"
   },
   "about": {
     "title": "About me",
-    "p1": "Backend & AI Engineer specializing in Python, Odoo, and LangChain. I build scalable systems with FastAPI, Docker, and PostgreSQL, applying TDD practices to deliver robust solutions. Currently focused on AI-powered applications and ERP customization.",
-    "p2": "Experienced in developing fiscal modules for Odoo (300+ tests), RAG systems with LangChain, and containerized deployments. Open to remote opportunities in AI/Backend engineering."
+    "p1": "Backend & AI Engineer working in Python, Odoo and LangChain. I build fiscal and operational systems with FastAPI, Docker and PostgreSQL, and I test them before I trust them: TDD, CI on every push and published pass counts.",
+    "p2": "Recent work spans Venezuelan SENIAT, ISLR and IVA compliance inside Odoo 19, a RAG assistant over tax regulations, and a phase-governed runtime for coding agents. Open to remote Backend, AI and DevOps roles or freelance engagements."
+  },
+  "ledger": {
+    "title": "Evidence ledger",
+    "colCase": "Case",
+    "colEvidence": "Evidence",
+    "colCI": "CI",
+    "colRelease": "Release",
+    "pass": "Passing",
+    "proprietary": "Proprietary",
+    "demoNda": "Public demo · NDA code",
+    "evOdoo": "474 tests + 9 E2E",
+    "evAssistant": "957 passed · 13 skipped",
+    "evPoseidon": "1,181 tests · 72 files",
+    "evKeel": "6 meta-skills · 5 phases",
+    "note": "Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026."
   },
   "service": {
-    "title": "What I'm doing",
+    "title": "Scope of work",
     "backend": {
       "title": "Backend Development",
-      "desc": "Building REST APIs with FastAPI, Python, and PostgreSQL. Clean architecture, TDD, and containerized deployments with Docker."
+      "desc": "REST APIs with FastAPI, Python and PostgreSQL. Clean architecture, TDD and containerised deploys.",
+      "tools": "FastAPI · PostgreSQL · Docker · pytest"
     },
     "odoo": {
       "title": "Odoo Development",
-      "desc": "Custom module development, fiscal compliance, and ERP integrations. 300+ tests ensuring reliability in production environments."
+      "desc": "Custom modules, fiscal compliance and ERP integrations; the ContaFis module runs 474 tests plus 9 E2E in CI.",
+      "tools": "Odoo 17/19 · Python · PostgreSQL · Docker"
     },
     "ai": {
       "title": "AI Engineering",
-      "desc": "RAG systems, LangChain agents, and LLM-powered applications. Vector databases, prompt engineering, and evaluation frameworks."
+      "desc": "RAG pipelines, LangChain and LangGraph agents, and LLM-backed tools with vector search over domain documents.",
+      "tools": "LangChain · LangGraph · ChromaDB · LangSmith"
     },
     "devops": {
       "title": "DevOps & Cloud",
-      "desc": "Docker containerization, CI/CD pipelines, AWS deployments. Infrastructure as code and monitoring."
+      "desc": "Docker packaging, CI/CD pipelines, webhooks and Linux administration for small teams that ship often.",
+      "tools": "GitHub Actions · Docker · AWS · Linux"
     }
   },
   "skills": {
-    "title": "Tech Stack",
-    "python": "Python",
-    "odoo": "Odoo Framework",
-    "fastapi": "FastAPI",
-    "docker": "Docker",
-    "langchain": "LangChain / LLMs",
-    "postgresql": "PostgreSQL",
-    "tdd": "TDD / Testing",
-    "aws": "AWS / Cloud"
+    "title": "Working stack",
+    "coreLabel": "Core",
+    "core": "Python · FastAPI · Odoo 17/19 · PostgreSQL · REST APIs · Pydantic",
+    "aiLabel": "AI & agents",
+    "ai": "LangChain · LangGraph · LangSmith · ChromaDB · RAG · OpenAI · NVIDIA NIM",
+    "opsLabel": "Delivery",
+    "ops": "Docker · GitHub Actions · Linux · Webhooks · n8n · AWS",
+    "frontLabel": "Frontend",
+    "front": "TypeScript · JavaScript · React · Next.js"
   },
   "featured": {
-    "title": "Featured Links & CV",
-    "github": "GitHub Profile",
-    "linkedin": "LinkedIn Profile",
-    "profileReadme": "Profile README",
-    "cvEn": "Download CV (EN)",
-    "cvEs": "Download CV (ES)"
+    "github": "GitHub profile: MrErov",
+    "linkedin": "LinkedIn profile: Eurick Ospino",
+    "profileReadme": "GitHub profile README",
+    "profileReadmeShort": "Profile README",
+    "cvEn": "Download CV in English (PDF)",
+    "cvEs": "Download CV in Spanish (PDF)"
   },
   "resume": {
     "title": "Resume",
@@ -115,44 +145,93 @@
   },
   "portfolio": {
     "title": "Portfolio",
+    "lede": "Four public case files and one under NDA. Open a repository to check the numbers yourself.",
+    "filterLabel": "Filter case files",
     "filterAll": "All",
     "filterOdoo": "Odoo",
     "filterAI": "AI/ML",
     "filterBackend": "Backend",
-    "selectCategory": "Select category",
     "project1": {
       "title": "ContaFis Odoo",
-      "category": "Odoo",
-      "meta": "337 automated tests · Python / Odoo"
+      "category": "Odoo · Fiscal compliance",
+      "alt": "ContaFis Odoo compliance board with company cards and pending documents",
+      "stack": "Odoo 19 · Python · PostgreSQL · Docker",
+      "summary": "Fiscal, parafiscal and document compliance for Venezuelan companies on Odoo 19: SENIAT calendar, ISLR reconciliation, IVA ledger, email and WhatsApp alerts, AI invoice digitisation and a bot inside Discuss.",
+      "tests": "474 unit + 9 E2E",
+      "license": "Proprietary"
     },
     "project2": {
       "title": "ContaFis AI Assistant",
-      "category": "AI/ML",
-      "meta": "680 automated tests · LangChain / RAG"
+      "category": "AI/ML · RAG assistant",
+      "alt": "ContaFis AI settings page with the chat assistant answering tax deadline questions",
+      "stack": "LangChain · LangGraph · ChromaDB · FastAPI",
+      "summary": "Conversational assistant over SENIAT, ISLR and IVA regulations. LangGraph orchestrates retrieval over ChromaDB; the public repository is the reference architecture for the production system under NDA.",
+      "tests": "957 passed · 13 skipped",
+      "release": "Public demo",
+      "license": "NDA code"
     },
     "project3": {
       "title": "Keel Nav",
-      "category": "Methodology",
-      "meta": "MIT · SDD + TDD + ODD · Harness-agnostic"
+      "category": "Methodology · Pure Markdown",
+      "alt": "Keel Nav banner: the structural keel for AI-assisted engineering",
+      "stack": "Markdown · SDD + TDD + ODD",
+      "summary": "A harness-agnostic protocol for AI-assisted engineering: five phases, six pure-Markdown meta-skills and blind audits built on SDD, TDD, ODD and EGM. Runs in any LLM interface with no runtime dependency.",
+      "evidence": "6 meta-skills · 5 phases",
+      "harness": "Any LLM interface",
+      "license": "MIT"
     },
     "project4": {
       "title": "Poseidon Agent",
-      "category": "AI Agent",
-      "meta": "213 passing tests · Python / Textual TUI · MIT"
+      "category": "AI agent · Local-first CLI",
+      "alt": "Poseidon Agent illustration: Poseidon holding a lantern and trident",
+      "stack": "Python · Textual TUI · LiteLLM",
+      "summary": "Guided runtime for Keel Nav: drives Claude Code, Codex, OpenCode, LiteLLM or Herdr through six fixed phases with layered memory, a deterministic gatekeeper and a Textual TUI.",
+      "tests": "1,181 tests · 72 files",
+      "release": "v4.8.0 Alpha",
+      "license": "MIT"
     },
     "project5": {
       "title": "Private Enterprise Backend",
-      "category": "Private / NDA",
-      "nda": "Private Enterprise Project (NDA)"
+      "category": "Private · NDA",
+      "seal": "Sealed file",
+      "stack": "Enterprise backend · Details under NDA",
+      "summary": "Enterprise backend under a non-disclosure agreement. Scope, stack and outcomes are covered by the NDA and discussed in conversation.",
+      "status": "Under NDA",
+      "link": "Not public"
     }
   },
+  "case": {
+    "testsLabel": "Tests",
+    "ciLabel": "CI",
+    "releaseLabel": "Release",
+    "licenseLabel": "License",
+    "evidenceLabel": "Evidence",
+    "harnessLabel": "Harness",
+    "statusLabel": "Status",
+    "linkLabel": "Link",
+    "repo": "Repository",
+    "demo": "Live demo"
+  },
   "contact": {
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "location": "Location",
+    "remote": "Remote · Venezuela",
     "title": "Contact",
+    "directTitle": "Direct line",
+    "directNote": "For roles, freelance work or a question about a case file, email is the fastest route.",
+    "cvLabel": "CV",
+    "cvEnText": "English (PDF)",
+    "cvEsText": "Español (PDF)",
     "formTitle": "Get in touch",
-    "namePlaceholder": "Full name",
-    "emailPlaceholder": "Email address",
-    "messagePlaceholder": "Your Message",
-    "sendBtn": "Send Message",
+    "nameLabel": "Full name",
+    "emailLabel": "Email address",
+    "messageLabel": "Message",
+    "sendBtn": "Send message",
     "orEmailPrefix": "Or reach me directly at"
+  },
+  "footer": {
+    "note": "Static HTML, CSS and JS — no framework, no build step."
   }
 }

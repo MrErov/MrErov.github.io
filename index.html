@@ -5,872 +5,828 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="page.title">Eurick Ospino - Backend & AI Engineer</title>
+  <title data-i18n="page.title">Eurick Ospino — Backend &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Eurick Ospino, Backend &amp; AI Engineer: Odoo fiscal modules, RAG assistants and agent tooling, documented as an audit dossier with tests, CI and releases.">
+  <meta name="color-scheme" content="light">
 
-  <!--
-    - favicon
-  -->
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
-  <!--
-    - custom css link
-  -->
+  <link rel="preload" href="./assets/fonts/spectral-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/spectral-700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
 
-  <main>
+  <main class="desk">
 
-    <!--
-      - #SIDEBAR
-    -->
+    <div class="sheet">
 
-    <aside class="sidebar" data-sidebar>
+      <!--
+        - #MASTHEAD
+      -->
+      <header class="masthead">
 
-      <div class="sidebar-info">
+        <div class="masthead-main">
+          <h1 class="masthead-name" data-i18n="sidebar.name">Eurick Ospino</h1>
 
-        <figure class="avatar-box">
-          <img src="./assets/images/profile.jpg" alt="Eurick Ospino" width="80">
-        </figure>
+          <p class="masthead-role">
+            <span data-i18n="masthead.role">Backend &amp; AI Engineer</span>
+            <span class="masthead-stack" data-i18n="masthead.stack">Python · Odoo · LLM systems</span>
+          </p>
 
-        <div class="info-content">
-          <h1 class="name" title="Eurick Ospino" data-i18n="sidebar.name">Eurick Ospino</h1>
+          <p class="masthead-lede" data-i18n="masthead.lede">
+            I build fiscal, backend and AI systems in Python, and I keep the receipts: test counts, CI runs and releases are on this page.
+          </p>
 
-          <p class="title" data-i18n="sidebar.title">Backend & AI Engineer</p>
+          <p class="masthead-place">
+            <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5a2.5 2.5 0 0 0-2.5 2.5c0 1.8 2.5 5 2.5 5s2.5-3.2 2.5-5A2.5 2.5 0 0 0 6 1.5Z"/></svg>
+            <span data-i18n="contact.remote">Remote · Venezuela</span>
+          </p>
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span data-i18n="sidebar.showContacts">Show Contacts</span>
+        <div class="masthead-side">
+          <p class="stamp">
+            <span class="stamp-inner">
+              <strong class="stamp-main" data-i18n="masthead.stamp">Open to remote</strong>
+              <span class="stamp-sub" data-i18n="masthead.stampSub">Backend · AI · DevOps</span>
+            </span>
+          </p>
+        </div>
 
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
+      </header>
+
+
+      <!--
+        - #FILEBAR
+      -->
+      <div class="filebar">
+
+        <nav class="tabs" data-i18n-title="nav.label" title="Dossier sections">
+          <button class="tab active" type="button" data-nav-link data-nav-page="about" aria-current="page" data-i18n="nav.about">About</button>
+          <button class="tab" type="button" data-nav-link data-nav-page="resume" data-i18n="nav.resume">Resume</button>
+          <button class="tab" type="button" data-nav-link data-nav-page="portfolio" data-i18n="nav.portfolio">Portfolio</button>
+          <button class="tab" type="button" data-nav-link data-nav-page="contact" data-i18n="nav.contact">Contact</button>
+        </nav>
+
+        <div class="filebar-tools">
+          <a class="tool-link" href="./cv/cv-en.pdf" target="_blank" rel="noopener" download data-i18n-title="featured.cvEn" title="Download CV in English (PDF)">
+            <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v7M3.2 6 6 8.8 8.8 6M2 10.75h8"/></svg>
+            <span>CV EN</span>
+          </a>
+          <a class="tool-link" href="./cv/cv-es.pdf" target="_blank" rel="noopener" download data-i18n-title="featured.cvEs" title="Download CV in Spanish (PDF)">
+            <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v7M3.2 6 6 8.8 8.8 6M2 10.75h8"/></svg>
+            <span>CV ES</span>
+          </a>
+
+          <div class="lang-switch" role="group" data-i18n-title="lang.label" title="Language">
+            <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+            <button class="lang-btn" type="button" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+          </div>
+        </div>
 
       </div>
 
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="contact.email">Email</p>
-
-              <a href="mailto:eurickramiro.ospinovelasquez@gmail.com" class="contact-link">eurickramiro.ospinovelasquez@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="contact.linkedin">LinkedIn</p>
-
-              <a href="https://www.linkedin.com/in/eurick-ospino-18a75a134/" class="contact-link" target="_blank" rel="noopener">linkedin.com/in/eurick-ospino</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="logo-github"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="contact.github">GitHub</p>
-
-              <a href="https://github.com/MrErov" class="contact-link" target="_blank" rel="noopener">github.com/MrErov</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="contact.location">Location</p>
-
-              <address data-i18n="contact.remote">Remote</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/MrErov" class="social-link" target="_blank" rel="noopener" aria-label="GitHub">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/eurick-ospino-18a75a134/" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="mailto:eurickramiro.ospinovelasquez@gmail.com" class="social-link" aria-label="Email">
-              <ion-icon name="mail-outline"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
 
       <!--
-        - #NAVBAR
+        - #DOSSIER
       -->
+      <div class="dossier" id="main-content" tabindex="-1">
 
-      <nav class="navbar">
+        <aside class="sidebar" data-sidebar>
 
-        <ul class="navbar-list">
+          <button class="sidebar-toggle" type="button" data-sidebar-btn aria-expanded="false" aria-controls="sidebar-body">
+            <span class="sidebar-toggle-text">
+              <span class="sidebar-toggle-label" data-i18n="sidebar.toggle">Record &amp; contact</span>
+              <span class="sidebar-toggle-name" data-i18n="sidebar.caption">Eurick Ospino · mrerov</span>
+            </span>
+            <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </button>
 
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link data-nav-page="about" data-i18n="nav.about">About</button>
-          </li>
+          <div class="sidebar-body" id="sidebar-body">
 
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-page="resume" data-i18n="nav.resume">Resume</button>
-          </li>
+            <figure class="portrait">
+              <img src="./assets/images/profile.jpg" alt="Eurick Ospino" width="800" height="800">
+              <figcaption data-i18n="sidebar.caption">Eurick Ospino · mrerov</figcaption>
+            </figure>
 
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-page="portfolio" data-i18n="nav.portfolio">Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-page="contact" data-i18n="nav.contact">Contact</button>
-          </li>
-
-        </ul>
-
-        <!-- Language Switcher -->
-        <div class="lang-switcher" id="lang-switcher">
-          <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
-          <button class="lang-btn" data-lang="es" aria-label="Español">ES</button>
-        </div>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="about.title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p data-i18n="about.p1">
-            Backend & AI Engineer specializing in Python, Odoo, and LangChain. I build scalable systems with FastAPI, Docker, and PostgreSQL, applying TDD practices to deliver robust solutions. Currently focused on AI-powered applications and ERP customization.
-          </p>
-
-          <p data-i18n="about.p2">
-            Experienced in developing fiscal modules for Odoo (300+ tests), RAG systems with LangChain, and containerized deployments. Open to remote opportunities in AI/Backend engineering.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title" data-i18n="service.title">What I'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <ion-icon name="code-outline" style="font-size: 2.4rem;"></ion-icon>
+            <dl class="particulars">
+              <div>
+                <dt data-i18n="sidebar.focusLabel">Focus</dt>
+                <dd data-i18n="sidebar.focus">Backend · Odoo · AI systems</dd>
               </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title" data-i18n="service.backend.title">Backend Development</h4>
-
-                <p class="service-item-text" data-i18n="service.backend.desc">
-                  Building REST APIs with FastAPI, Python, and PostgreSQL. Clean architecture, TDD, and containerized deployments with Docker.
-                </p>
+              <div>
+                <dt data-i18n="sidebar.statusLabel">Status</dt>
+                <dd data-i18n="sidebar.status">Open to remote roles &amp; freelance</dd>
               </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <ion-icon name="cube-outline" style="font-size: 2.4rem;"></ion-icon>
+              <div>
+                <dt data-i18n="contact.location">Location</dt>
+                <dd data-i18n="contact.remote">Remote · Venezuela</dd>
               </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title" data-i18n="service.odoo.title">Odoo Development</h4>
-
-                <p class="service-item-text" data-i18n="service.odoo.desc">
-                  Custom module development, fiscal compliance, and ERP integrations. 300+ tests ensuring reliability in production environments.
-                </p>
+              <div>
+                <dt data-i18n="contact.email">Email</dt>
+                <dd><a href="mailto:eurickramiro.ospinovelasquez@gmail.com">eurickramiro.ospinovelasquez@gmail.com</a></dd>
               </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <ion-icon name="construct-outline" style="font-size: 2.4rem;"></ion-icon>
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title" data-i18n="service.ai.title">AI Engineering</h4>
-
-                <p class="service-item-text" data-i18n="service.ai.desc">
-                  RAG systems, LangChain agents, and LLM-powered applications. Vector databases, prompt engineering, and evaluation frameworks.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <ion-icon name="cloud-outline" style="font-size: 2.4rem;"></ion-icon>
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title" data-i18n="service.devops.title">DevOps & Cloud</h4>
-
-                <p class="service-item-text" data-i18n="service.devops.desc">
-                  Docker containerization, CI/CD pipelines, AWS deployments. Infrastructure as code and monitoring.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - tech stack / skills
-        -->
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title" data-i18n="skills.title">Tech Stack</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.python">Python</h5>
-                <data value="95">95%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.odoo">Odoo Framework</h5>
-                <data value="90">90%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.fastapi">FastAPI</h5>
-                <data value="90">90%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.docker">Docker</h5>
-                <data value="85">85%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.langchain">LangChain / LLMs</h5>
-                <data value="85">85%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.postgresql">PostgreSQL</h5>
-                <data value="85">85%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.tdd">TDD / Testing</h5>
-                <data value="90">90%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="skills.aws">AWS / Cloud</h5>
-                <data value="75">75%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 75%;"></div>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - featured links / CV downloads
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title" data-i18n="featured.title">Featured Links & CV</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="https://github.com/MrErov" target="_blank" rel="noopener" aria-label="GitHub Profile" data-i18n-title="featured.github" title="GitHub Profile">
-                <ion-icon name="logo-github" style="font-size: 2.4rem; color: var(--on-background);"></ion-icon>
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.linkedin.com/in/eurick-ospino-18a75a134/" target="_blank" rel="noopener" aria-label="LinkedIn Profile" data-i18n-title="featured.linkedin" title="LinkedIn Profile">
-                <ion-icon name="logo-linkedin" style="font-size: 2.4rem; color: var(--on-background);"></ion-icon>
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://github.com/MrErov" target="_blank" rel="noopener" aria-label="GitHub Profile README" data-i18n-title="featured.profileReadme" title="Profile README">
-                <ion-icon name="person-outline" style="font-size: 2.4rem; color: var(--on-background);"></ion-icon>
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="./cv/cv-en.pdf" target="_blank" rel="noopener" aria-label="Download CV (EN)" data-i18n-title="featured.cvEn" title="Download CV (EN)" download>
-                <ion-icon name="document-text-outline" style="font-size: 2.4rem; color: var(--tech-cyan);"></ion-icon>
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="./cv/cv-es.pdf" target="_blank" rel="noopener" aria-label="Descargar CV (ES)" data-i18n-title="featured.cvEs" title="Descargar CV (ES)" download>
-                <ion-icon name="document-text-outline" style="font-size: 2.4rem; color: var(--tech-green);"></ion-icon>
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="resume.title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="resume.education">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.edu1.title">Universidad Centroccidental "Lisandro Alvarado" (UCLA) — Telematics Engineering</h4>
-
-              <span data-i18n="resume.edu1.dates">2025 — Present</span>
-
-              <p class="timeline-text" data-i18n="resume.edu1.desc">
-                4th semester. Barquisimeto, Venezuela.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.edu2.title">Instituto Universitario Jesús Obrero (IUJO) — T.S.U. in Informatics</h4>
-
-              <span data-i18n="resume.edu2.dates">2021 — 2025</span>
-
-              <p class="timeline-text" data-i18n="resume.edu2.desc">
-                Higher University Technician in Informatics. Barquisimeto, Venezuela.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="briefcase-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="resume.experience">Professional Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.exp1.title">Hiresprint LLC — Backend Developer (Remote)</h4>
-
-              <span data-i18n="resume.exp1.dates">Mar. 2026 — Jul. 2026</span>
-
-              <p class="timeline-text" data-i18n="resume.exp1.desc">
-                AI-powered call automation (Shuttler): GPT-4 and ElevenLabs agents triggered by webhooks, processing +200 calls/day (-40% handling time). Real-time tracking: asynchronous module supporting +500 concurrent connections (-30% status tickets). Automated API integration pipeline (REST/JSON) for a mass web editor (+50% speed).
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.exp2.title">Binaural — Product Intern (Barquisimeto, VEN)</h4>
-
-              <span data-i18n="resume.exp2.dates">Nov. 2024 — Jan. 2025</span>
-
-              <p class="timeline-text" data-i18n="resume.exp2.desc">
-                Custom Python drivers for Odoo v17 integrating hardware peripherals with IoT and POS IoT modules. Query and logic flow optimization in Point of Sale (POS) and Accounting modules, managing tax logic and journal entries.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.exp3.title">Granjas de Minería Alloy — Operations Specialist (Barquisimeto, VEN)</h4>
-
-              <span data-i18n="resume.exp3.dates">Feb. 2022 — Nov. 2022</span>
-
-              <p class="timeline-text" data-i18n="resume.exp3.desc">
-                Supervised cryptocurrency mining infrastructure, monitored KPIs (Hashrate, temperature), and optimized operational efficiency.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="ribbon-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="resume.certifications">Certifications</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.cert1.title">CCNA: Enterprise Networking, Security, and Automation — Cisco / IUJO</h4>
-
-              <span data-i18n="resume.cert1.dates">2025</span>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" data-i18n="resume.cert2.title">Linux SysAdmin in Action: Server Management and Protection (150 hours) — SellingOne</h4>
-
-              <span data-i18n="resume.cert2.dates">2025</span>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title" data-i18n="resume.skills">Technical Skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="resume.skill1">Backend & Python</h5>
-              </div>
-              <p class="timeline-text" data-i18n="resume.skill1Items">Python, FastAPI, Odoo v17/v19, Node.js, Pydantic, REST API creation and consumption.</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="resume.skill2">AI & Agents</h5>
-              </div>
-              <p class="timeline-text" data-i18n="resume.skill2Items">LangChain, LangGraph, LangSmith, RAG (ChromaDB), LLM integration (OpenAI, NVIDIA NIM), Prompt Engineering.</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="resume.skill3">Methodologies</h5>
-              </div>
-              <p class="timeline-text" data-i18n="resume.skill3Items">TDD (Test-Driven Development), SDD (Spec-Driven Development), ODD (Observation-Driven Development).</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="resume.skill4">Systems & DevOps</h5>
-              </div>
-              <p class="timeline-text" data-i18n="resume.skill4Items">Docker, Git, GitHub Actions (CI/CD), Webhooks, n8n, Linux Administration.</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" data-i18n="resume.skill5">Frontend (Full-stack)</h5>
-              </div>
-              <p class="timeline-text" data-i18n="resume.skill5Items">TypeScript, JavaScript, React, Next.js.</p>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="portfolio.title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn data-filter-value="all" data-i18n="portfolio.filterAll">All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn data-filter-value="odoo" data-i18n="portfolio.filterOdoo">Odoo</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn data-filter-value="ai/ml" data-i18n="portfolio.filterAI">AI/ML</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn data-filter-value="backend" data-i18n="portfolio.filterBackend">Backend</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value data-i18n="portfolio.selectCategory">Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item data-filter-value="all" data-i18n="portfolio.filterAll">All</button>
+            </dl>
+
+            <ul class="side-links">
+              <li>
+                <a href="https://github.com/MrErov" target="_blank" rel="noopener" data-i18n-title="featured.github" title="GitHub profile: MrErov">
+                  <span>GitHub</span>
+                  <span class="side-link-handle" aria-hidden="true">@MrErov</span>
+                  <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                </a>
               </li>
-
-              <li class="select-item">
-                <button data-select-item data-filter-value="odoo" data-i18n="portfolio.filterOdoo">Odoo</button>
+              <li>
+                <a href="https://www.linkedin.com/in/eurick-ospino-18a75a134/" target="_blank" rel="noopener" data-i18n-title="featured.linkedin" title="LinkedIn profile: Eurick Ospino">
+                  <span>LinkedIn</span>
+                  <span class="side-link-handle" aria-hidden="true">/in/eurick-ospino</span>
+                  <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                </a>
               </li>
-
-              <li class="select-item">
-                <button data-select-item data-filter-value="ai/ml" data-i18n="portfolio.filterAI">AI/ML</button>
+              <li>
+                <a href="https://github.com/MrErov/MrErov" target="_blank" rel="noopener" data-i18n-title="featured.profileReadme" title="GitHub profile README">
+                  <span data-i18n="featured.profileReadmeShort">Profile README</span>
+                  <span class="side-link-handle" aria-hidden="true">MrErov/MrErov</span>
+                  <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                </a>
               </li>
-
-              <li class="select-item">
-                <button data-select-item data-filter-value="backend" data-i18n="portfolio.filterBackend">Backend</button>
-              </li>
-
             </ul>
 
           </div>
 
-          <ul class="project-list">
+        </aside>
 
-            <!-- Project 1: ContaFis Odoo -->
-            <li class="project-item  active" data-filter-item data-category="odoo">
-              <a href="https://github.com/MrErov/contafis-odoo" target="_blank" rel="noopener">
 
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
+        <div class="content">
 
-                  <img src="./assets/images/projects/contafis-odoo.png" alt="ContaFis Odoo" loading="lazy">
-                </figure>
+          <!--
+            - #ABOUT
+          -->
+          <article class="page about active" data-page="about">
 
-                <h3 class="project-title" data-i18n="portfolio.project1.title">ContaFis Odoo</h3>
+            <h2 class="page-title" data-i18n="about.title">About me</h2>
 
-                <p class="project-category" data-i18n="portfolio.project1.category">Odoo</p>
+            <div class="about-text">
+              <p data-i18n="about.p1">
+                Backend &amp; AI Engineer working in Python, Odoo and LangChain. I build fiscal and operational systems with FastAPI, Docker and PostgreSQL, and I test them before I trust them: TDD, CI on every push and published pass counts.
+              </p>
+              <p data-i18n="about.p2">
+                Recent work spans Venezuelan SENIAT, ISLR and IVA compliance inside Odoo 19, a RAG assistant over tax regulations, and a phase-governed runtime for coding agents. Open to remote Backend, AI and DevOps roles or freelance engagements.
+              </p>
+            </div>
 
-                <p class="project-meta" data-i18n="portfolio.project1.meta" data-i18n-title="portfolio.project1.meta" title="337 automated tests · Python / Odoo">337 automated tests · Python / Odoo</p>
+            <section class="section" aria-labelledby="ledger-title">
+              <h3 class="section-title" id="ledger-title" data-i18n="ledger.title">Evidence ledger</h3>
 
-              </a>
-            </li>
+              <div class="ledger-wrap">
+                <table class="ledger">
+                  <thead>
+                    <tr>
+                      <th scope="col" data-i18n="ledger.colCase">Case</th>
+                      <th scope="col" data-i18n="ledger.colEvidence">Evidence</th>
+                      <th scope="col" data-i18n="ledger.colCI">CI</th>
+                      <th scope="col" data-i18n="ledger.colRelease">Release</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">
+                        <a href="https://github.com/MrErov/contafis-odoo" target="_blank" rel="noopener">contafis-odoo</a>
+                        <span class="ledger-stack">Odoo 19 · Python · PostgreSQL</span>
+                      </th>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colEvidence">Evidence</span>
+                        <span class="cell-value mono" data-i18n="ledger.evOdoo">474 tests + 9 E2E</span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colCI">CI</span>
+                        <span class="cell-value"><span class="status-pass" data-i18n="ledger.pass">Passing</span></span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colRelease">Release</span>
+                        <span class="cell-value mono">v1.4.0 · <span data-i18n="ledger.proprietary">Proprietary</span></span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <a href="https://github.com/MrErov/contafis-assistant" target="_blank" rel="noopener">contafis-assistant</a>
+                        <span class="ledger-stack">LangChain · LangGraph · ChromaDB</span>
+                      </th>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colEvidence">Evidence</span>
+                        <span class="cell-value mono" data-i18n="ledger.evAssistant">957 passed · 13 skipped</span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colCI">CI</span>
+                        <span class="cell-value"><span class="status-pass" data-i18n="ledger.pass">Passing</span></span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colRelease">Release</span>
+                        <span class="cell-value mono" data-i18n="ledger.demoNda">Public demo · NDA code</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <a href="https://github.com/MrErov/poseidon-agent" target="_blank" rel="noopener">poseidon-agent</a>
+                        <span class="ledger-stack">Python · Textual TUI · LiteLLM</span>
+                      </th>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colEvidence">Evidence</span>
+                        <span class="cell-value mono" data-i18n="ledger.evPoseidon">1,181 tests · 72 files</span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colCI">CI</span>
+                        <span class="cell-value"><span class="status-pass" data-i18n="ledger.pass">Passing</span></span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colRelease">Release</span>
+                        <span class="cell-value mono">v4.8.0 · MIT</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <a href="https://github.com/MrErov/keel-nav" target="_blank" rel="noopener">keel-nav</a>
+                        <span class="ledger-stack">Markdown · SDD + TDD + ODD</span>
+                      </th>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colEvidence">Evidence</span>
+                        <span class="cell-value mono" data-i18n="ledger.evKeel">6 meta-skills · 5 phases</span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colCI">CI</span>
+                        <span class="cell-value mono">—</span>
+                      </td>
+                      <td>
+                        <span class="cell-label" data-i18n="ledger.colRelease">Release</span>
+                        <span class="cell-value mono">MIT</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
 
-            <!-- Project 2: ContaFis AI Assistant -->
-            <li class="project-item  active" data-filter-item data-category="ai/ml">
-              <a href="https://github.com/MrErov/contafis-assistant" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/contafis-ai.webp" alt="ContaFis AI Assistant" loading="lazy">
-                </figure>
-
-                <h3 class="project-title" data-i18n="portfolio.project2.title">ContaFis AI Assistant</h3>
-
-                <p class="project-category" data-i18n="portfolio.project2.category">AI/ML</p>
-
-                <p class="project-meta" data-i18n="portfolio.project2.meta" data-i18n-title="portfolio.project2.meta" title="680 automated tests · LangChain / RAG">680 automated tests · LangChain / RAG</p>
-
-              </a>
-            </li>
-
-            <!-- Project 3: Keel Nav -->
-            <li class="project-item  active" data-filter-item data-category="ai/ml">
-              <a href="https://github.com/MrErov/keel-nav" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/keel-nav.png" alt="Keel Nav" loading="lazy">
-                </figure>
-
-                <h3 class="project-title" data-i18n="portfolio.project3.title">Keel Nav</h3>
-
-                <p class="project-category" data-i18n="portfolio.project3.category">Methodology</p>
-
-                <p class="project-meta" data-i18n="portfolio.project3.meta" data-i18n-title="portfolio.project3.meta" title="MIT · SDD + TDD + ODD · Harness-agnostic">MIT · SDD + TDD + ODD · Harness-agnostic</p>
-
-              </a>
-            </li>
-
-            <!-- Project 4: Poseidon Agent -->
-            <li class="project-item  active" data-filter-item data-category="ai/ml">
-              <a href="https://github.com/MrErov/poseidon-agent" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/poseidon-agent.jpg" alt="Poseidon Agent" loading="lazy">
-                </figure>
-
-                <h3 class="project-title" data-i18n="portfolio.project4.title">Poseidon Agent</h3>
-
-                <p class="project-category" data-i18n="portfolio.project4.category">AI Agent</p>
-
-                <p class="project-meta" data-i18n="portfolio.project4.meta" data-i18n-title="portfolio.project4.meta" title="213 passing tests · Python / Textual TUI · MIT">213 passing tests · Python / Textual TUI · MIT</p>
-
-              </a>
-            </li>
-
-            <!-- Project 5: Private Enterprise Backend (NDA - no public link) -->
-            <li class="project-item  active" data-filter-item data-category="backend">
-              <div class="project-private">
-
-                <figure class="project-img project-img-private">
-                  <ion-icon name="lock-closed-outline" class="project-private-icon"></ion-icon>
-                </figure>
-
-                <h3 class="project-title" data-i18n="portfolio.project5.title">Private Enterprise Backend</h3>
-
-                <p class="project-category" data-i18n="portfolio.project5.category">Private / NDA</p>
-
-                <p class="project-nda" data-i18n="portfolio.project5.nda">Private Enterprise Project (NDA)</p>
-
+                <p class="ledger-note" data-i18n="ledger.note">
+                  Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026.
+                </p>
               </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
+            </section>
 
 
+            <section class="section" aria-labelledby="scope-title">
+              <h3 class="section-title" id="scope-title" data-i18n="service.title">Scope of work</h3>
 
+              <ul class="scope-list">
+                <li class="scope-row">
+                  <h4 class="scope-name" data-i18n="service.backend.title">Backend Development</h4>
+                  <div class="scope-body">
+                    <p data-i18n="service.backend.desc">REST APIs with FastAPI, Python and PostgreSQL. Clean architecture, TDD and containerised deploys.</p>
+                    <p class="scope-stack" data-i18n="service.backend.tools">FastAPI · PostgreSQL · Docker · pytest</p>
+                  </div>
+                </li>
+
+                <li class="scope-row">
+                  <h4 class="scope-name" data-i18n="service.odoo.title">Odoo Development</h4>
+                  <div class="scope-body">
+                    <p data-i18n="service.odoo.desc">Custom modules, fiscal compliance and ERP integrations; the ContaFis module runs 474 tests plus 9 E2E in CI.</p>
+                    <p class="scope-stack" data-i18n="service.odoo.tools">Odoo 17/19 · Python · PostgreSQL · Docker</p>
+                  </div>
+                </li>
+
+                <li class="scope-row">
+                  <h4 class="scope-name" data-i18n="service.ai.title">AI Engineering</h4>
+                  <div class="scope-body">
+                    <p data-i18n="service.ai.desc">RAG pipelines, LangChain and LangGraph agents, and LLM-backed tools with vector search over domain documents.</p>
+                    <p class="scope-stack" data-i18n="service.ai.tools">LangChain · LangGraph · ChromaDB · LangSmith</p>
+                  </div>
+                </li>
+
+                <li class="scope-row">
+                  <h4 class="scope-name" data-i18n="service.devops.title">DevOps &amp; Cloud</h4>
+                  <div class="scope-body">
+                    <p data-i18n="service.devops.desc">Docker packaging, CI/CD pipelines, webhooks and Linux administration for small teams that ship often.</p>
+                    <p class="scope-stack" data-i18n="service.devops.tools">GitHub Actions · Docker · AWS · Linux</p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+
+            <section class="section" aria-labelledby="stack-title">
+              <h3 class="section-title" id="stack-title" data-i18n="skills.title">Working stack</h3>
+
+              <dl class="stack-list">
+                <div class="stack-row">
+                  <dt data-i18n="skills.coreLabel">Core</dt>
+                  <dd data-i18n="skills.core">Python · FastAPI · Odoo 17/19 · PostgreSQL · REST APIs · Pydantic</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="skills.aiLabel">AI &amp; agents</dt>
+                  <dd data-i18n="skills.ai">LangChain · LangGraph · LangSmith · ChromaDB · RAG · OpenAI · NVIDIA NIM</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="skills.opsLabel">Delivery</dt>
+                  <dd data-i18n="skills.ops">Docker · GitHub Actions · Linux · Webhooks · n8n · AWS</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="skills.frontLabel">Frontend</dt>
+                  <dd data-i18n="skills.front">TypeScript · JavaScript · React · Next.js</dd>
+                </div>
+              </dl>
+            </section>
+
+          </article>
+
+
+          <!--
+            - #RESUME
+          -->
+          <article class="page resume" data-page="resume">
+
+            <h2 class="page-title" data-i18n="resume.title">Resume</h2>
+
+            <section class="section section-first" aria-labelledby="resume-education">
+              <h3 class="section-title" id="resume-education" data-i18n="resume.education">Education</h3>
+
+              <ol class="record-list">
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.edu1.dates">2025 — Present</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.edu1.title">Universidad Centroccidental "Lisandro Alvarado" (UCLA) — Telematics Engineering</h4>
+                    <p class="record-text" data-i18n="resume.edu1.desc">4th semester. Barquisimeto, Venezuela.</p>
+                  </div>
+                </li>
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.edu2.dates">2021 — 2025</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.edu2.title">Instituto Universitario Jesús Obrero (IUJO) — T.S.U. in Informatics</h4>
+                    <p class="record-text" data-i18n="resume.edu2.desc">Higher University Technician in Informatics. Barquisimeto, Venezuela.</p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section class="section" aria-labelledby="resume-experience">
+              <h3 class="section-title" id="resume-experience" data-i18n="resume.experience">Professional Experience</h3>
+
+              <ol class="record-list">
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.exp1.dates">Mar. 2026 — Jul. 2026</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.exp1.title">Hiresprint LLC — Backend Developer (Remote)</h4>
+                    <p class="record-text" data-i18n="resume.exp1.desc">AI-powered call automation (Shuttler): GPT-4 and ElevenLabs agents triggered by webhooks, processing +200 calls/day (-40% handling time). Real-time tracking: asynchronous module supporting +500 concurrent connections (-30% status tickets). Automated API integration pipeline (REST/JSON) for a mass web editor (+50% speed).</p>
+                  </div>
+                </li>
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.exp2.dates">Nov. 2024 — Jan. 2025</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.exp2.title">Binaural — Product Intern (Barquisimeto, VEN)</h4>
+                    <p class="record-text" data-i18n="resume.exp2.desc">Custom Python drivers for Odoo v17 integrating hardware peripherals with IoT and POS IoT modules. Query and logic flow optimization in Point of Sale (POS) and Accounting modules, managing tax logic and journal entries.</p>
+                  </div>
+                </li>
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.exp3.dates">Feb. 2022 — Nov. 2022</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.exp3.title">Granjas de Minería Alloy — Operations Specialist (Barquisimeto, VEN)</h4>
+                    <p class="record-text" data-i18n="resume.exp3.desc">Supervised cryptocurrency mining infrastructure, monitored KPIs (Hashrate, temperature), and optimized operational efficiency.</p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section class="section" aria-labelledby="resume-certifications">
+              <h3 class="section-title" id="resume-certifications" data-i18n="resume.certifications">Certifications</h3>
+
+              <ol class="record-list">
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.cert1.dates">2025</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.cert1.title">CCNA: Enterprise Networking, Security, and Automation — Cisco / IUJO</h4>
+                  </div>
+                </li>
+                <li class="record">
+                  <p class="record-date" data-i18n="resume.cert2.dates">2025</p>
+                  <div class="record-body">
+                    <h4 class="record-title" data-i18n="resume.cert2.title">Linux SysAdmin in Action: Server Management and Protection (150 hours) — SellingOne</h4>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section class="section" aria-labelledby="resume-skills">
+              <h3 class="section-title" id="resume-skills" data-i18n="resume.skills">Technical Skills</h3>
+
+              <dl class="stack-list stack-list-wide">
+                <div class="stack-row">
+                  <dt data-i18n="resume.skill1">Backend &amp; Python</dt>
+                  <dd data-i18n="resume.skill1Items">Python, FastAPI, Odoo v17/v19, Node.js, Pydantic, REST API creation and consumption.</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="resume.skill2">AI &amp; Agents</dt>
+                  <dd data-i18n="resume.skill2Items">LangChain, LangGraph, LangSmith, RAG (ChromaDB), LLM integration (OpenAI, NVIDIA NIM), Prompt Engineering.</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="resume.skill3">Methodologies</dt>
+                  <dd data-i18n="resume.skill3Items">TDD (Test-Driven Development), SDD (Spec-Driven Development), ODD (Observation-Driven Development).</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="resume.skill4">Systems &amp; DevOps</dt>
+                  <dd data-i18n="resume.skill4Items">Docker, Git, GitHub Actions (CI/CD), Webhooks, n8n, Linux Administration.</dd>
+                </div>
+                <div class="stack-row">
+                  <dt data-i18n="resume.skill5">Frontend (Full-stack)</dt>
+                  <dd data-i18n="resume.skill5Items">TypeScript, JavaScript, React, Next.js.</dd>
+                </div>
+              </dl>
+
+              <p class="resume-downloads">
+                <a href="./cv/cv-en.pdf" target="_blank" rel="noopener" download>CV EN (PDF)</a>
+                <span aria-hidden="true">·</span>
+                <a href="./cv/cv-es.pdf" target="_blank" rel="noopener" download>CV ES (PDF)</a>
+              </p>
+            </section>
+
+          </article>
+
+
+          <!--
+            - #PORTFOLIO
+          -->
+          <article class="page portfolio" data-page="portfolio">
+
+            <h2 class="page-title" data-i18n="portfolio.title">Portfolio</h2>
+            <p class="page-lede" data-i18n="portfolio.lede">Four public case files and one under NDA. Open a repository to check the numbers yourself.</p>
+
+            <div class="filters" role="group" data-i18n-title="portfolio.filterLabel" title="Filter case files">
+              <button class="filter-btn active" type="button" data-filter-btn data-filter-value="all" aria-pressed="true" data-i18n="portfolio.filterAll">All</button>
+              <button class="filter-btn" type="button" data-filter-btn data-filter-value="odoo" aria-pressed="false" data-i18n="portfolio.filterOdoo">Odoo</button>
+              <button class="filter-btn" type="button" data-filter-btn data-filter-value="ai/ml" aria-pressed="false" data-i18n="portfolio.filterAI">AI/ML</button>
+              <button class="filter-btn" type="button" data-filter-btn data-filter-value="backend" aria-pressed="false" data-i18n="portfolio.filterBackend">Backend</button>
+            </div>
+
+            <ul class="case-list">
+
+              <!-- Case 01: ContaFis Odoo -->
+              <li class="case active" data-filter-item data-category="odoo">
+                <article class="case-file" aria-labelledby="case-contafis-odoo">
+                  <header class="case-head">
+                    <h3 class="case-title" id="case-contafis-odoo" data-i18n="portfolio.project1.title">ContaFis Odoo</h3>
+                    <p class="case-meta">
+                      <span class="case-ref">File 01</span>
+                      <span data-i18n="portfolio.project1.category">Odoo · Fiscal compliance</span>
+                    </p>
+                  </header>
+
+                  <div class="case-body">
+                    <figure class="exhibit">
+                      <div class="exhibit-frame">
+                        <img src="./assets/images/projects/contafis-odoo.png" alt="ContaFis Odoo compliance board with company cards and pending documents" data-i18n-alt="portfolio.project1.alt" width="2880" height="1110" loading="lazy">
+                      </div>
+                      <figcaption data-i18n="portfolio.project1.stack">Odoo 19 · Python · PostgreSQL · Docker</figcaption>
+                    </figure>
+
+                    <div class="case-info">
+                      <p class="case-summary" data-i18n="portfolio.project1.summary">
+                        Fiscal, parafiscal and document compliance for Venezuelan companies on Odoo 19: SENIAT calendar, ISLR reconciliation, IVA ledger, email and WhatsApp alerts, AI invoice digitisation and a bot inside Discuss.
+                      </p>
+
+                      <dl class="evidence">
+                        <div>
+                          <dt data-i18n="case.testsLabel">Tests</dt>
+                          <dd class="mono" data-i18n="portfolio.project1.tests">474 unit + 9 E2E</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.ciLabel">CI</dt>
+                          <dd><span class="status-pass" data-i18n="ledger.pass">Passing</span></dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.releaseLabel">Release</dt>
+                          <dd class="mono">v1.4.0</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.licenseLabel">License</dt>
+                          <dd data-i18n="portfolio.project1.license">Proprietary</dd>
+                        </div>
+                      </dl>
+
+                      <p class="case-links">
+                        <a class="case-link" href="https://github.com/MrErov/contafis-odoo" target="_blank" rel="noopener">
+                          <span data-i18n="case.repo">Repository</span>
+                          <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+
+              <!-- Case 02: ContaFis AI Assistant -->
+              <li class="case active" data-filter-item data-category="ai/ml">
+                <article class="case-file" aria-labelledby="case-contafis-ai">
+                  <header class="case-head">
+                    <h3 class="case-title" id="case-contafis-ai" data-i18n="portfolio.project2.title">ContaFis AI Assistant</h3>
+                    <p class="case-meta">
+                      <span class="case-ref">File 02</span>
+                      <span data-i18n="portfolio.project2.category">AI/ML · RAG assistant</span>
+                    </p>
+                  </header>
+
+                  <div class="case-body">
+                    <figure class="exhibit">
+                      <div class="exhibit-frame">
+                        <img src="./assets/images/projects/contafis-ai.webp" alt="ContaFis AI settings page with the chat assistant answering tax deadline questions" data-i18n-alt="portfolio.project2.alt" width="1475" height="589" loading="lazy">
+                      </div>
+                      <figcaption data-i18n="portfolio.project2.stack">LangChain · LangGraph · ChromaDB · FastAPI</figcaption>
+                    </figure>
+
+                    <div class="case-info">
+                      <p class="case-summary" data-i18n="portfolio.project2.summary">
+                        Conversational assistant over SENIAT, ISLR and IVA regulations. LangGraph orchestrates retrieval over ChromaDB; the public repository is the reference architecture for the production system under NDA.
+                      </p>
+
+                      <dl class="evidence">
+                        <div>
+                          <dt data-i18n="case.testsLabel">Tests</dt>
+                          <dd class="mono" data-i18n="portfolio.project2.tests">957 passed · 13 skipped</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.ciLabel">CI</dt>
+                          <dd><span class="status-pass" data-i18n="ledger.pass">Passing</span></dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.releaseLabel">Release</dt>
+                          <dd data-i18n="portfolio.project2.release">Public demo</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.licenseLabel">License</dt>
+                          <dd data-i18n="portfolio.project2.license">NDA code</dd>
+                        </div>
+                      </dl>
+
+                      <p class="case-links">
+                        <a class="case-link" href="https://github.com/MrErov/contafis-assistant" target="_blank" rel="noopener">
+                          <span data-i18n="case.repo">Repository</span>
+                          <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+
+              <!-- Case 03: Keel Nav -->
+              <li class="case active" data-filter-item data-category="ai/ml">
+                <article class="case-file" aria-labelledby="case-keel-nav">
+                  <header class="case-head">
+                    <h3 class="case-title" id="case-keel-nav" data-i18n="portfolio.project3.title">Keel Nav</h3>
+                    <p class="case-meta">
+                      <span class="case-ref">File 03</span>
+                      <span data-i18n="portfolio.project3.category">Methodology · Pure Markdown</span>
+                    </p>
+                  </header>
+
+                  <div class="case-body">
+                    <figure class="exhibit">
+                      <div class="exhibit-frame">
+                        <img src="./assets/images/projects/keel-nav.png" alt="Keel Nav banner: the structural keel for AI-assisted engineering" data-i18n-alt="portfolio.project3.alt" width="1200" height="627" loading="lazy">
+                      </div>
+                      <figcaption data-i18n="portfolio.project3.stack">Markdown · SDD + TDD + ODD</figcaption>
+                    </figure>
+
+                    <div class="case-info">
+                      <p class="case-summary" data-i18n="portfolio.project3.summary">
+                        A harness-agnostic protocol for AI-assisted engineering: five phases, six pure-Markdown meta-skills and blind audits built on SDD, TDD, ODD and EGM. Runs in any LLM interface with no runtime dependency.
+                      </p>
+
+                      <dl class="evidence">
+                        <div>
+                          <dt data-i18n="case.evidenceLabel">Evidence</dt>
+                          <dd class="mono" data-i18n="portfolio.project3.evidence">6 meta-skills · 5 phases</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.harnessLabel">Harness</dt>
+                          <dd data-i18n="portfolio.project3.harness">Any LLM interface</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.licenseLabel">License</dt>
+                          <dd data-i18n="portfolio.project3.license">MIT</dd>
+                        </div>
+                      </dl>
+
+                      <p class="case-links">
+                        <a class="case-link" href="https://github.com/MrErov/keel-nav" target="_blank" rel="noopener">
+                          <span data-i18n="case.repo">Repository</span>
+                          <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+
+              <!-- Case 04: Poseidon Agent -->
+              <li class="case active" data-filter-item data-category="ai/ml">
+                <article class="case-file" aria-labelledby="case-poseidon-agent">
+                  <header class="case-head">
+                    <h3 class="case-title" id="case-poseidon-agent" data-i18n="portfolio.project4.title">Poseidon Agent</h3>
+                    <p class="case-meta">
+                      <span class="case-ref">File 04</span>
+                      <span data-i18n="portfolio.project4.category">AI agent · Local-first CLI</span>
+                    </p>
+                  </header>
+
+                  <div class="case-body">
+                    <figure class="exhibit">
+                      <div class="exhibit-frame">
+                        <img src="./assets/images/projects/poseidon-agent.jpg" alt="Poseidon Agent illustration: Poseidon holding a lantern and trident" data-i18n-alt="portfolio.project4.alt" width="800" height="450" loading="lazy">
+                      </div>
+                      <figcaption data-i18n="portfolio.project4.stack">Python · Textual TUI · LiteLLM</figcaption>
+                    </figure>
+
+                    <div class="case-info">
+                      <p class="case-summary" data-i18n="portfolio.project4.summary">
+                        Guided runtime for Keel Nav: drives Claude Code, Codex, OpenCode, LiteLLM or Herdr through six fixed phases with layered memory, a deterministic gatekeeper and a Textual TUI.
+                      </p>
+
+                      <dl class="evidence">
+                        <div>
+                          <dt data-i18n="case.testsLabel">Tests</dt>
+                          <dd class="mono" data-i18n="portfolio.project4.tests">1,181 tests · 72 files</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.ciLabel">CI</dt>
+                          <dd class="mono"><span class="status-pass" data-i18n="ledger.pass">Passing</span> · 2 OS × 4 Python</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.releaseLabel">Release</dt>
+                          <dd class="mono" data-i18n="portfolio.project4.release">v4.8.0 Alpha</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.licenseLabel">License</dt>
+                          <dd data-i18n="portfolio.project4.license">MIT</dd>
+                        </div>
+                      </dl>
+
+                      <p class="case-links">
+                        <a class="case-link" href="https://github.com/MrErov/poseidon-agent" target="_blank" rel="noopener">
+                          <span data-i18n="case.repo">Repository</span>
+                          <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                        </a>
+                        <a class="case-link" href="https://poseidon-agent.apposters.com/" target="_blank" rel="noopener">
+                          <span data-i18n="case.demo">Live demo</span>
+                          <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.2 3H9v4.8"/></svg>
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+
+              <!-- Case 05: Private Enterprise Backend (NDA) -->
+              <li class="case active" data-filter-item data-category="backend">
+                <article class="case-file" aria-labelledby="case-private">
+                  <header class="case-head">
+                    <h3 class="case-title" id="case-private" data-i18n="portfolio.project5.title">Private Enterprise Backend</h3>
+                    <p class="case-meta">
+                      <span class="case-ref">File 05</span>
+                      <span data-i18n="portfolio.project5.category">Private · NDA</span>
+                    </p>
+                  </header>
+
+                  <div class="case-body">
+                    <figure class="exhibit">
+                      <div class="exhibit-sealed">
+                        <div class="seal">
+                          <span class="seal-mark">NDA</span>
+                          <span class="seal-note" data-i18n="portfolio.project5.seal">Sealed file</span>
+                        </div>
+                      </div>
+                      <figcaption data-i18n="portfolio.project5.stack">Enterprise backend · Details under NDA</figcaption>
+                    </figure>
+
+                    <div class="case-info">
+                      <p class="case-summary" data-i18n="portfolio.project5.summary">
+                        Enterprise backend under a non-disclosure agreement. Scope, stack and outcomes are covered by the NDA and discussed in conversation.
+                      </p>
+
+                      <dl class="evidence">
+                        <div>
+                          <dt data-i18n="case.statusLabel">Status</dt>
+                          <dd data-i18n="portfolio.project5.status">Under NDA</dd>
+                        </div>
+                        <div>
+                          <dt data-i18n="case.linkLabel">Link</dt>
+                          <dd data-i18n="portfolio.project5.link">Not public</dd>
+                        </div>
+                      </dl>
+                    </div>
+                  </div>
+                </article>
+              </li>
+
+            </ul>
+
+          </article>
+
+
+          <!--
+            - #CONTACT
+          -->
+          <article class="page contact" data-page="contact">
+
+            <h2 class="page-title" data-i18n="contact.title">Contact</h2>
+
+            <div class="contact-grid">
+
+              <section class="contact-direct" aria-labelledby="contact-direct-title">
+                <h3 class="section-title" id="contact-direct-title" data-i18n="contact.directTitle">Direct line</h3>
+                <p class="contact-note" data-i18n="contact.directNote">For roles, freelance work or a question about a case file, email is the fastest route.</p>
+
+                <a class="contact-email" href="mailto:eurickramiro.ospinovelasquez@gmail.com">eurickramiro.ospinovelasquez@gmail.com</a>
+
+                <dl class="particulars particulars-contact">
+                  <div>
+                    <dt data-i18n="contact.linkedin">LinkedIn</dt>
+                    <dd><a href="https://www.linkedin.com/in/eurick-ospino-18a75a134/" target="_blank" rel="noopener">eurick-ospino</a></dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="contact.github">GitHub</dt>
+                    <dd><a href="https://github.com/MrErov" target="_blank" rel="noopener">MrErov</a></dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="contact.location">Location</dt>
+                    <dd data-i18n="contact.remote">Remote · Venezuela</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="contact.cvLabel">CV</dt>
+                    <dd>
+                      <a href="./cv/cv-en.pdf" target="_blank" rel="noopener" download data-i18n="contact.cvEnText">English (PDF)</a>
+                      <span aria-hidden="true">·</span>
+                      <a href="./cv/cv-es.pdf" target="_blank" rel="noopener" download data-i18n="contact.cvEsText">Español (PDF)</a>
+                    </dd>
+                  </div>
+                </dl>
+              </section>
+
+              <section class="contact-form" aria-labelledby="contact-form-title">
+                <h3 class="section-title" id="contact-form-title" data-i18n="contact.formTitle">Get in touch</h3>
+
+                <form action="https://formspree.io/f/your-form-id" method="POST" class="form" data-form>
+
+                  <div class="field">
+                    <label for="contact-name" data-i18n="contact.nameLabel">Full name</label>
+                    <input id="contact-name" type="text" name="fullname" class="form-input" required data-form-input autocomplete="name">
+                  </div>
+
+                  <div class="field">
+                    <label for="contact-email" data-i18n="contact.emailLabel">Email address</label>
+                    <input id="contact-email" type="email" name="email" class="form-input" required data-form-input autocomplete="email">
+                  </div>
+
+                  <div class="field">
+                    <label for="contact-message" data-i18n="contact.messageLabel">Message</label>
+                    <textarea id="contact-message" name="message" class="form-input" rows="6" required data-form-input></textarea>
+                  </div>
+
+                  <div class="form-foot">
+                    <button class="btn-send" type="submit" disabled data-form-btn>
+                      <span data-i18n="contact.sendBtn">Send message</span>
+                      <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg>
+                    </button>
+
+                    <p class="form-hint">
+                      <span data-i18n="contact.orEmailPrefix">Or reach me directly at</span>
+                      <a href="mailto:eurickramiro.ospinovelasquez@gmail.com">eurickramiro.ospinovelasquez@gmail.com</a>
+                    </p>
+                  </div>
+
+                </form>
+              </section>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
 
 
       <!--
-        - #CONTACT
+        - #COLOPHON
       -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="contact.title">Contact</h2>
-        </header>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title" data-i18n="contact.formTitle">Get in touch</h3>
-
-          <form action="https://formspree.io/f/your-form-id" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input data-i18n-placeholder="contact.namePlaceholder">
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input data-i18n-placeholder="contact.emailPlaceholder">
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input data-i18n-placeholder="contact.messagePlaceholder"></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span data-i18n="contact.sendBtn">Send Message</span>
-            </button>
-
-          </form>
-
-          <p style="margin-top: 1.5rem; text-align: center; color: var(--on-background-60);">
-            <span data-i18n="contact.orEmailPrefix">Or reach me directly at</span>
-            <a href="mailto:eurickramiro.ospinovelasquez@gmail.com" style="color: var(--tech-cyan);">eurickramiro.ospinovelasquez@gmail.com</a>
-          </p>
-
-        </section>
-
-      </article>
+      <footer class="colophon">
+        <p>© 2026 Eurick Ospino · <a href="https://github.com/MrErov" target="_blank" rel="noopener">@mrerov</a></p>
+        <p data-i18n="footer.note">Static HTML, CSS and JS — no framework, no build step.</p>
+      </footer>
 
     </div>
 
   </main>
 
-
-
-
-
-  <!--
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - i18n js link
-  -->
   <script src="./assets/js/i18n.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 
 </body>
 

@@ -1,120 +1,81 @@
 'use strict';
 
+const $ = (selector, scope = document) => scope.querySelector(selector);
+const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
 
+// sidebar toggle (mobile)
+const sidebar = $('[data-sidebar]');
+const sidebarBtn = $('[data-sidebar-btn]');
 
-// element toggle function
-const elementToggleFunc = function (elem) { elem.classList.toggle("active"); }
-
-
-
-// sidebar variables
-const sidebar = document.querySelector("[data-sidebar]");
-const sidebarBtn = document.querySelector("[data-sidebar-btn]");
-
-// sidebar toggle functionality for mobile
-sidebarBtn.addEventListener("click", function () { elementToggleFunc(sidebar); });
-
-
-
-// custom select variables
-const select = document.querySelector("[data-select]");
-const selectItems = document.querySelectorAll("[data-select-item]");
-const selectValue = document.querySelector("[data-selecct-value]");
-const filterBtn = document.querySelectorAll("[data-filter-btn]");
-
-select.addEventListener("click", function () { elementToggleFunc(this); });
-
-// add event in all select items
-for (let i = 0; i < selectItems.length; i++) {
-  selectItems[i].addEventListener("click", function () {
-
-    let selectedValue = this.dataset.filterValue;
-    selectValue.innerText = this.innerText;
-    elementToggleFunc(select);
-    filterFunc(selectedValue);
-
+if (sidebar && sidebarBtn) {
+  sidebarBtn.addEventListener('click', () => {
+    const open = sidebar.classList.toggle('active');
+    sidebarBtn.setAttribute('aria-expanded', String(open));
   });
 }
 
-// filter variables
-const filterItems = document.querySelectorAll("[data-filter-item]");
+// portfolio filters
+const filterBtns = $$('[data-filter-btn]');
+const filterItems = $$('[data-filter-item]');
 
 const filterFunc = function (selectedValue) {
-
-  for (let i = 0; i < filterItems.length; i++) {
-
-    if (selectedValue === "all") {
-      filterItems[i].classList.add("active");
-    } else if (selectedValue === filterItems[i].dataset.category) {
-      filterItems[i].classList.add("active");
-    } else {
-      filterItems[i].classList.remove("active");
-    }
-
-  }
-
-}
-
-// add event in all filter button items for large screen
-let lastClickedBtn = filterBtn[0];
-
-for (let i = 0; i < filterBtn.length; i++) {
-
-  filterBtn[i].addEventListener("click", function () {
-
-    let selectedValue = this.dataset.filterValue;
-    selectValue.innerText = this.innerText;
-    filterFunc(selectedValue);
-
-    lastClickedBtn.classList.remove("active");
-    this.classList.add("active");
-    lastClickedBtn = this;
-
+  filterItems.forEach((item) => {
+    const match = selectedValue === 'all' || item.dataset.category === selectedValue;
+    item.classList.toggle('active', match);
   });
+};
 
-}
+filterBtns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach((other) => {
+      const on = other === btn;
+      other.classList.toggle('active', on);
+      other.setAttribute('aria-pressed', String(on));
+    });
+    filterFunc(btn.dataset.filterValue);
+  });
+});
 
+// contact form: enable submit only when valid
+const form = $('[data-form]');
+const formInputs = $$('[data-form-input]');
+const formBtn = $('[data-form-btn]');
 
-
-// contact form variables
-const form = document.querySelector("[data-form]");
-const formInputs = document.querySelectorAll("[data-form-input]");
-const formBtn = document.querySelector("[data-form-btn]");
-
-// add event to all form input field
-for (let i = 0; i < formInputs.length; i++) {
-  formInputs[i].addEventListener("input", function () {
-
-    // check form validation
+if (form && formBtn) {
+  const syncForm = () => {
     if (form.checkValidity()) {
-      formBtn.removeAttribute("disabled");
+      formBtn.removeAttribute('disabled');
     } else {
-      formBtn.setAttribute("disabled", "");
+      formBtn.setAttribute('disabled', '');
     }
+  };
 
-  });
+  formInputs.forEach((input) => input.addEventListener('input', syncForm));
+  syncForm();
 }
 
+// page tabs
+const navLinks = $$('[data-nav-link]');
+const pages = $$('[data-page]');
 
+navLinks.forEach((link) => {
+  link.addEventListener('click', () => {
+    const target = link.dataset.navPage;
 
-// page navigation variables
-const navigationLinks = document.querySelectorAll("[data-nav-link]");
-const pages = document.querySelectorAll("[data-page]");
-
-// add event to all nav link
-for (let i = 0; i < navigationLinks.length; i++) {
-  navigationLinks[i].addEventListener("click", function () {
-
-    for (let i = 0; i < pages.length; i++) {
-      if (this.dataset.navPage === pages[i].dataset.page) {
-        pages[i].classList.add("active");
-        navigationLinks[i].classList.add("active");
-        window.scrollTo(0, 0);
+    navLinks.forEach((other) => {
+      const on = other === link;
+      other.classList.toggle('active', on);
+      if (on) {
+        other.setAttribute('aria-current', 'page');
       } else {
-        pages[i].classList.remove("active");
-        navigationLinks[i].classList.remove("active");
+        other.removeAttribute('aria-current');
       }
-    }
+    });
 
+    pages.forEach((page) => {
+      page.classList.toggle('active', page.dataset.page === target);
+    });
+
+    window.scrollTo(0, 0);
   });
-}
+});
