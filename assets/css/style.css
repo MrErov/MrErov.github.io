@@ -77,7 +77,7 @@
   --shadow-lift: 0 16px 30px -14px rgba(28, 27, 24, 0.55), 0 3px 8px rgba(28, 27, 24, 0.14);
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --sheet-max: 1280px;
+  --sheet-max: 1480px;
 }
 
 /* --------------------------------------------------------------------------
@@ -94,16 +94,15 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  scrollbar-color: #6b5f4c var(--desk);
+  scrollbar-color: var(--rule-strong) var(--paper-2);
 }
 
 body {
   min-height: 100vh;
-  background-color: var(--desk);
+  background-color: var(--paper);
   background-image:
-    radial-gradient(90rem 42rem at 50% -10%, rgba(214, 178, 120, 0.13), transparent 62%),
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.013) 0 1px, transparent 1px 96px);
-  background-attachment: fixed;
+    radial-gradient(96rem 42rem at 50% -12%, rgba(251, 247, 236, 0.65), transparent 64%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' opacity='.055' filter='url(%23n)'/%3E%3C/svg%3E");
   color: var(--ink);
   font-family: var(--font-serif);
   font-size: 1.0625rem;
@@ -181,12 +180,12 @@ a:hover {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--desk);
+  background: var(--paper-2);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #6b5f4c;
-  border: 3px solid var(--desk);
+  background: var(--rule-strong);
+  border: 3px solid var(--paper-2);
   border-radius: 8px;
 }
 
@@ -248,30 +247,19 @@ a:hover {
    -------------------------------------------------------------------------- */
 
 .desk {
-  padding: clamp(12px, 3vw, 44px) clamp(10px, 2vw, 28px) clamp(28px, 4vw, 64px);
+  padding: 0 clamp(16px, 3vw, 48px) clamp(24px, 4vw, 56px);
 }
 
 .sheet {
   position: relative;
   width: min(100%, var(--sheet-max));
   margin: 0 auto;
-  padding: clamp(24px, 3.4vw, 46px) clamp(20px, 4.4vw, 60px) 26px;
-  background-color: var(--paper);
-  border-radius: 2px;
-  box-shadow: var(--shadow-sheet);
+  padding: clamp(20px, 3vw, 40px) clamp(4px, 1.5vw, 24px) 26px;
+  background-color: transparent;
 }
 
-/* paper grain, sits under the content */
 .sheet::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  opacity: 0.06;
-  mix-blend-mode: multiply;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  display: none;
 }
 
 .sheet > * {
